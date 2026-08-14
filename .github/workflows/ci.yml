@@ -28,5 +28,5 @@ jobs:
         python -m py_compile "IMPLEMENTATION OF BLOCKS WORLD PROGRAM"
         python -m py_compile "IMPLEMENTION OF A FUZZY INFERENCE SYSTEM"
         python -m py_compile "IMPLEMENTION OF FORWARD CHAINING"
-        python -m py_compile "Implementation of simple Clause"
+        # "Implementation of simple Clause" is written in Prolog
         python -m py_compile "Implementation of unification and resolution algorithm"
